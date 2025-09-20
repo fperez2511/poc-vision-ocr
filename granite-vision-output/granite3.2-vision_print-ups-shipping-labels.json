@@ -1,0 +1,6 @@
+{
+    "original_image_path": "input/print-ups-shipping-labels.jpg",
+    "extracted_text": "\n<doc>     111111111    MARCROINC \n     LOSANGELS CA90010 UNITEDSTATES \n     SHIPTO:    LANE MARTIN \n     8801986582197 \n     BOLIVERDESIGNS \n     STE10 \n     DHA KA \n     BANGLADESH \n     2LBS    1OF1 \n     SHP#X37301SWHZ \n     DATE:31JAN2022 \n     UPS   EXPRESS \n     TRACKING#12X373016690 \n     SAM \n     BILLING-F/D    DESC.Belt(#50) \n     PurchaseNo:1250 \n     XOL22.01.28 NW \n     ShipperagreestotheUPSTermsfoundatwww. \n     intermediaryandlimitstheCarrier'sliabilityfordamage,lossordelay. \n     Theshipmentinanywayitdeemsappropriate. \n     shippercertifiesthatthecommodities,techno- \n     accordancewiththeExportAdministrationRegulations. \n     65996 \n     KEY </doc>",
+    "model_used": "granite3.2-vision",
+    "processing_time_seconds": 36.28
+}
